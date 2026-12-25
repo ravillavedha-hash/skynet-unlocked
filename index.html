@@ -19,9 +19,7 @@
   --gold:#e9b44c;
 }
 
-* {
-  box-sizing:border-box;
-}
+* { box-sizing:border-box; }
 
 html {
   width:100%;
@@ -39,13 +37,8 @@ body {
   font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
 }
 
-button,input,select {
-  font:inherit;
-}
-
-button {
-  touch-action:manipulation;
-}
+button,input,select { font:inherit; }
+button { touch-action:manipulation; }
 
 /* WELCOME SCREEN */
 
@@ -134,9 +127,7 @@ button {
   max-width:520px;
 }
 
-.welcome-message strong {
-  color:#f3c66b;
-}
+.welcome-message strong { color:#f3c66b; }
 
 .welcome-button {
   margin-top:34px;
@@ -156,11 +147,9 @@ button {
   transform:translateY(-1px);
 }
 
-.welcome[hidden] {
-  display:none;
-}
+.welcome[hidden] { display:none; }
 
-/* WEBSITE HEADER */
+/* HEADER */
 
 .top {
   background:var(--navy);
@@ -198,9 +187,7 @@ button {
   letter-spacing:.2px;
 }
 
-.brand small {
-  color:#b9c7d8;
-}
+.brand small { color:#b9c7d8; }
 
 .topright {
   font-size:12px;
@@ -324,9 +311,7 @@ button {
   font-size:12px;
 }
 
-.toolbar b {
-  color:var(--ink);
-}
+.toolbar b { color:var(--ink); }
 
 .grid {
   display:grid;
@@ -422,9 +407,7 @@ button {
   font-size:11px;
 }
 
-.jobfoot b {
-  white-space:nowrap;
-}
+.jobfoot b { white-space:nowrap; }
 
 .empty {
   padding:50px 20px;
@@ -433,7 +416,7 @@ button {
   grid-column:1/-1;
 }
 
-/* JOB DETAILS DRAWER */
+/* JOB DETAILS */
 
 .overlay {
   position:fixed;
@@ -444,9 +427,7 @@ button {
   z-index:30;
 }
 
-.overlay.show {
-  display:flex;
-}
+.overlay.show { display:flex; }
 
 .drawer {
   background:#fff;
@@ -544,9 +525,7 @@ button {
   overflow-wrap:anywhere;
 }
 
-.attachment-list a {
-  overflow-wrap:anywhere;
-}
+.attachment-list a { overflow-wrap:anywhere; }
 
 .footer {
   color:#8793a3;
@@ -558,13 +537,8 @@ button {
 /* TABLETS AND SMALL LAPTOPS */
 
 @media (max-width:1000px) {
-  .top {
-    padding:16px 22px;
-  }
-
-  .wrap {
-    padding:0 20px;
-  }
+  .top { padding:16px 22px; }
+  .wrap { padding:0 20px; }
 
   .grid {
     grid-template-columns:repeat(2,minmax(0,1fr));
@@ -574,58 +548,37 @@ button {
     grid-template-columns:repeat(2,minmax(0,1fr));
   }
 
-  .filters input {
-    grid-column:1/-1;
-  }
+  .filters input { grid-column:1/-1; }
 
   .hero {
     align-items:flex-start;
     flex-direction:column;
   }
 
-  .stats {
-    width:100%;
-  }
-
-  .stat {
-    flex:1;
-    min-width:0;
-  }
+  .stats { width:100%; }
+  .stat { flex:1; min-width:0; }
 }
 
 /* ANDROID AND IPHONE */
 
 @media (max-width:600px) {
-  body {
-    font-size:14px;
-  }
+  body { font-size:14px; }
 
   .top {
     padding:13px 15px;
     gap:10px;
   }
 
-  .brand {
-    gap:9px;
-    min-width:0;
-  }
+  .brand { gap:9px; min-width:0; }
 
   .mark {
     width:36px;
     height:36px;
   }
 
-  .brand strong {
-    font-size:14px;
-  }
-
-  .brand small {
-    font-size:11px;
-  }
-
-  .topright {
-    display:none;
-  }
+  .brand strong { font-size:14px; }
+  .brand small { font-size:11px; }
+  .topright { display:none; }
 
   .wrap {
     margin:22px auto;
@@ -637,13 +590,8 @@ button {
     margin-bottom:18px;
   }
 
-  .hero h1 {
-    font-size:clamp(23px,7vw,29px);
-  }
-
-  .hero p {
-    font-size:13px;
-  }
+  .hero h1 { font-size:clamp(23px,7vw,29px); }
+  .hero p { font-size:13px; }
 
   .stats {
     display:grid;
@@ -657,13 +605,8 @@ button {
     text-align:center;
   }
 
-  .stat b {
-    font-size:18px;
-  }
-
-  .stat span {
-    font-size:9px;
-  }
+  .stat b { font-size:18px; }
+  .stat span { font-size:9px; }
 
   .filters {
     padding:12px;
@@ -671,18 +614,14 @@ button {
     gap:9px;
   }
 
-  .filters input {
-    grid-column:auto;
-  }
+  .filters input { grid-column:auto; }
 
   .field {
     min-height:46px;
     font-size:14px;
   }
 
-  .reset {
-    min-height:46px;
-  }
+  .reset { min-height:46px; }
 
   .toolbar {
     align-items:flex-start;
@@ -701,22 +640,15 @@ button {
     min-height:auto;
   }
 
-  .jobhead {
-    flex-wrap:wrap;
-  }
-
-  .job h3 {
-    font-size:16px;
-  }
+  .jobhead { flex-wrap:wrap; }
+  .job h3 { font-size:16px; }
 
   .jobfoot {
     gap:8px;
     align-items:flex-start;
   }
 
-  .welcome {
-    padding:16px;
-  }
+  .welcome { padding:16px; }
 
   .welcome-card {
     width:100%;
@@ -724,9 +656,7 @@ button {
     border-radius:19px;
   }
 
-  .welcome h1 {
-    font-size:clamp(27px,8vw,38px);
-  }
+  .welcome h1 { font-size:clamp(27px,8vw,38px); }
 
   .welcome-byline {
     font-size:clamp(27px,7.5vw,36px);
@@ -734,9 +664,7 @@ button {
     margin:22px 0 6px;
   }
 
-  .welcome-message {
-    font-size:19px;
-  }
+  .welcome-message { font-size:19px; }
 
   .welcome-button {
     width:100%;
@@ -752,45 +680,20 @@ button {
     padding-bottom:max(20px,env(safe-area-inset-bottom));
   }
 
-  .drawer h2 {
-    font-size:22px;
-  }
-
-  .detailgrid {
-    grid-template-columns:1fr;
-  }
-
-  .footer {
-    padding-bottom:24px;
-  }
+  .drawer h2 { font-size:22px; }
+  .detailgrid { grid-template-columns:1fr; }
+  .footer { padding-bottom:24px; }
 }
 
 /* VERY SMALL PHONES */
 
 @media (max-width:380px) {
-  .wrap {
-    padding:0 10px;
-  }
-
-  .welcome-card {
-    padding:25px 15px;
-  }
-
-  .welcome-byline {
-    font-size:26px;
-  }
-
-  .welcome h1 {
-    font-size:27px;
-  }
-
-  .stat b {
-    font-size:16px;
-  }
-
-  .job {
-    padding:13px;
-  }
+  .wrap { padding:0 10px; }
+  .welcome-card { padding:25px 15px; }
+  .welcome-byline { font-size:26px; }
+  .welcome h1 { font-size:27px; }
+  .stat b { font-size:16px; }
+  .job { padding:13px; }
 
   .drawer {
     padding-left:13px;
@@ -806,12 +709,10 @@ button {
     box-shadow:none;
   }
 
-  .welcome-button:hover {
-    transform:none;
-  }
+  .welcome-button:hover { transform:none; }
 }
 
-/* REDUCED MOTION ACCESSIBILITY */
+/* REDUCED MOTION */
 
 @media (prefers-reduced-motion:reduce) {
   *,
@@ -833,15 +734,10 @@ button {
   <section class="welcome-card" aria-labelledby="welcome-title">
 
     <div class="welcome-mark">P</div>
-
     <div class="welcome-kicker">PreQl Club presents</div>
-
     <h1 id="welcome-title">SKYNET UNLOCKED</h1>
-
     <div class="welcome-byline">Vedha Shakthi Ravilla</div>
-
     <div class="welcome-club">From PreQl Club</div>
-
     <div class="welcome-presents">Presents to you</div>
 
     <p class="welcome-message">
@@ -859,20 +755,15 @@ button {
 <!-- WEBSITE HEADER -->
 
 <header class="top">
-
   <div class="brand">
     <div class="mark">B</div>
-
     <div>
       <strong>BITSoM Placement Hub</strong>
       <small>One place for every opportunity</small>
     </div>
   </div>
 
-  <div class="topright">
-    STUDENT OPPORTUNITY DIRECTORY
-  </div>
-
+  <div class="topright">STUDENT OPPORTUNITY DIRECTORY</div>
 </header>
 
 <!-- MAIN WEBSITE -->
@@ -880,19 +771,13 @@ button {
 <main class="wrap">
 
   <div class="hero">
-
     <div>
       <div class="eyebrow">Placement intelligence</div>
-
       <h1>Explore opportunities.</h1>
-
-      <p>
-        Search roles, compare companies and open the job descriptions.
-      </p>
+      <p>Search roles, compare companies and open the job descriptions.</p>
     </div>
 
     <div class="stats">
-
       <div class="stat">
         <b id="total">62</b>
         <span>POSTINGS</span>
@@ -907,20 +792,13 @@ button {
         <b id="functions">—</b>
         <span>FUNCTIONS</span>
       </div>
-
     </div>
-
   </div>
 
   <!-- FILTERS -->
 
   <section class="panel filters">
-
-    <input
-      id="q"
-      class="field"
-      placeholder="Search company, role, title or keywords…"
-    >
+    <input id="q" class="field" placeholder="Search company, role, title or keywords…">
 
     <select id="fn" class="field">
       <option value="">All job functions</option>
@@ -936,19 +814,13 @@ button {
     </select>
 
     <button id="reset" class="reset">Reset</button>
-
   </section>
 
   <!-- JOB COUNT -->
 
   <div class="toolbar">
-
-    <span>
-      <b id="count">62</b> opportunities found
-    </span>
-
+    <span><b id="count">62</b> opportunities found</span>
     <span>Choose a listing to view details</span>
-
   </div>
 
   <!-- JOB CARDS -->
@@ -964,23 +836,19 @@ button {
 <!-- JOB DETAILS -->
 
 <div id="overlay" class="overlay">
-
   <aside class="drawer">
-
-    <button class="close" id="close" aria-label="Close details">
-      ×
-    </button>
-
+    <button class="close" id="close" aria-label="Close details">×</button>
     <div id="detail"></div>
-
   </aside>
-
 </div>
 
 <script>
 
 let jobs = [];
 let attachmentMap = {};
+
+/* Tracks whether a job detail is open */
+let jobDetailsOpen = false;
 
 const $ = id => document.getElementById(id);
 
@@ -1022,7 +890,6 @@ Promise.all([
     new Set(jobs.map(x => x.job_function)).size;
 
   fill('fn', 'job_function', 'All job functions');
-
   fill('sector', 'industry_sector', 'All industry sectors');
 
   render();
@@ -1058,11 +925,8 @@ function fill(id, key, label) {
 function render() {
 
   let q = $('q').value.toLowerCase();
-
   let fn = $('fn').value;
-
   let sec = $('sector').value;
-
   let sort = $('sort').value;
 
   let rows = jobs.filter(j =>
@@ -1100,15 +964,8 @@ function render() {
       <article class="job" data-id="${esc(j.id)}">
 
         <div class="jobhead">
-
-          <span class="company">
-            ${esc(j.company_name)}
-          </span>
-
-          <span class="pill">
-            ${esc(j.job_title)}
-          </span>
-
+          <span class="company">${esc(j.company_name)}</span>
+          <span class="pill">${esc(j.job_title)}</span>
         </div>
 
         <h3>${esc(j.job_title)}</h3>
@@ -1118,15 +975,8 @@ function render() {
         </div>
 
         <div class="meta">
-
-          <span class="tag">
-            ${esc(j.job_function)}
-          </span>
-
-          <span class="tag">
-            ${esc(j.industry_sector)}
-          </span>
-
+          <span class="tag">${esc(j.job_function)}</span>
+          <span class="tag">${esc(j.industry_sector)}</span>
         </div>
 
         <div class="jobfoot">
@@ -1151,9 +1001,7 @@ function render() {
     : '<div class="empty">No opportunities match your search. Try changing the filters.</div>';
 
   document.querySelectorAll('.job').forEach(el => {
-
     el.onclick = () => openJob(el.dataset.id);
-
   });
 
 }
@@ -1163,14 +1011,11 @@ function render() {
 function openJob(id) {
 
   let j = jobs.find(x => x.id === id);
-
   if (!j) return;
 
   $('detail').innerHTML = `
 
-    <div class="eyebrow">
-      ${esc(j.company_name)}
-    </div>
+    <div class="eyebrow">${esc(j.company_name)}</div>
 
     <h2>${esc(j.job_title)}</h2>
 
@@ -1189,11 +1034,8 @@ function openJob(id) {
         ].map(([a,b]) => `
 
           <div class="detail">
-
             <small>${a}</small>
-
             <b>${esc(b || 'Not specified')}</b>
-
           </div>
 
         `).join('')
@@ -1202,13 +1044,8 @@ function openJob(id) {
     </div>
 
     <div class="section">
-
       <h4>Written job description</h4>
-
-      <p>
-        ${esc(j.written_jd || 'No written description captured for this posting.')}
-      </p>
-
+      <p>${esc(j.written_jd || 'No written description captured for this posting.')}</p>
     </div>
 
     <div class="section">
@@ -1259,58 +1096,65 @@ function openJob(id) {
     </div>
 
     <div class="section">
-
       <h4>Extraction status</h4>
-
       <p>${esc(j.extraction_status || '')}</p>
-
     </div>
 
   `;
 
   $('overlay').classList.add('show');
-
   document.body.style.overflow = 'hidden';
 
+  /*
+    Add one browser history entry when opening the first job.
+    This lets mobile swipe-back and browser Back close the drawer.
+  */
+
+  if (!jobDetailsOpen) {
+    history.pushState({ jobDetails: true }, '');
+    jobDetailsOpen = true;
+  }
+
 }
-
-/* SEARCH AND FILTER EVENTS */
-
-$('q').oninput = render;
-
-$('fn').onchange = render;
-
-$('sector').onchange = render;
-
-$('sort').onchange = render;
-
-/* RESET FILTERS */
-
-$('reset').onclick = () => {
-
-  $('q').value = '';
-
-  $('fn').value = '';
-
-  $('sector').value = '';
-
-  $('sort').value = 'company';
-
-  render();
-
-};
 
 /* CLOSE JOB DETAILS */
 
 function closeJob() {
 
-  $('overlay').classList.remove('show');
+  if (!jobDetailsOpen) return;
 
-  document.body.style.overflow = '';
+  /*
+    Going back triggers popstate, which closes the drawer.
+  */
+
+  history.back();
 
 }
 
+/*
+  MOBILE SWIPE-BACK, ANDROID BACK AND BROWSER BACK
+  All trigger this event when the job-details history entry is removed.
+*/
+
+window.addEventListener('popstate', () => {
+
+  if (jobDetailsOpen) {
+
+    $('overlay').classList.remove('show');
+
+    document.body.style.overflow = '';
+
+    jobDetailsOpen = false;
+
+  }
+
+});
+
+/* CLOSE BUTTON */
+
 $('close').onclick = closeJob;
+
+/* CLICK OUTSIDE THE DRAWER */
 
 $('overlay').onclick = e => {
 
@@ -1320,6 +1164,8 @@ $('overlay').onclick = e => {
 
 };
 
+/* ESCAPE KEY */
+
 document.addEventListener('keydown', e => {
 
   if (e.key === 'Escape') {
@@ -1328,7 +1174,27 @@ document.addEventListener('keydown', e => {
 
 });
 
-/* WELCOME SCREEN CONTROL */
+/* SEARCH AND FILTER EVENTS */
+
+$('q').oninput = render;
+$('fn').onchange = render;
+$('sector').onchange = render;
+$('sort').onchange = render;
+
+/* RESET FILTERS */
+
+$('reset').onclick = () => {
+
+  $('q').value = '';
+  $('fn').value = '';
+  $('sector').value = '';
+  $('sort').value = 'company';
+
+  render();
+
+};
+
+/* WELCOME SCREEN */
 
 $('enterSite').onclick = () => {
 
